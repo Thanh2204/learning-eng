@@ -26,6 +26,7 @@ import {
 } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { useTheme } from '../../context/ThemeContext';
+import { ALL_IELTS_TOPICS } from '../../data';
 import { GlobalSearchModal } from './GlobalSearchModal';
 import { ToastContainer } from '../ui/CommonUI';
 
@@ -65,7 +66,7 @@ export const AppLayout: React.FC = () => {
       items: [
         { to: '/', label: 'Dashboard', icon: LayoutDashboard },
         { to: '/roadmap', label: 'General & IT Roadmap', icon: Map },
-        { to: '/ielts', label: 'IELTS Hub', icon: Award, badge: '26', badgeTone: 'rose' },
+        { to: '/ielts', label: 'IELTS Hub', icon: Award, badge: String(ALL_IELTS_TOPICS.length), badgeTone: 'rose' },
       ],
     },
     {

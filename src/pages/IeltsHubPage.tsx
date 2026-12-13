@@ -22,7 +22,7 @@ import { Topic, TopicStatus } from '../types';
 import { Badge, Card, ProgressBar, StatusBadge } from '../components/ui/CommonUI';
 
 type IeltsSection = 'all' | 'topics' | 'cambridge_book';
-type UnitRange = 'all' | '1-5' | '6-10' | '11-15' | '16-20';
+type UnitRange = 'all' | '1-5' | '6-10' | '11-15' | '16-20' | '21-25';
 
 export const IeltsHubPage: React.FC = () => {
   const { getTopicBreakdown } = useApp();
@@ -90,6 +90,7 @@ export const IeltsHubPage: React.FC = () => {
       if (unitRange === '6-10') return t.orderIndex >= 6 && t.orderIndex <= 10;
       if (unitRange === '11-15') return t.orderIndex >= 11 && t.orderIndex <= 15;
       if (unitRange === '16-20') return t.orderIndex >= 16 && t.orderIndex <= 20;
+      if (unitRange === '21-25') return t.orderIndex >= 21 && t.orderIndex <= 25;
       return true;
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -184,7 +185,7 @@ export const IeltsHubPage: React.FC = () => {
               IELTS Mastery Hub
             </h1>
             <p className="mt-2 text-sm text-indigo-100 leading-relaxed">
-              Tách biệt hoàn toàn thành 2 phân hệ rõ ràng: <strong>IELTS theo Chủ đề</strong> (Speaking Part 1–3 & Writing Task 2) và <strong>Trọn bộ sách Cambridge Vocabulary for IELTS (Unit 1 → Unit 20 — Pauline Cullen)</strong> với tổng cộng <strong>{ALL_IELTS_TOPICS.length} bài học</strong> & <strong>{stats.totalVocab} từ học thuật + collocations</strong>.
+              Tách biệt hoàn toàn thành 2 phân hệ rõ ràng: <strong>IELTS theo Chủ đề</strong> (Speaking Part 1–3 & Writing Task 2) và <strong>Trọn bộ sách Cambridge Vocabulary for IELTS (Unit 1 → Unit 25 — Pauline Cullen)</strong> với tổng cộng <strong>{ALL_IELTS_TOPICS.length} bài học</strong> & <strong>{stats.totalVocab} từ học thuật + collocations</strong>.
             </p>
           </div>
 
@@ -197,7 +198,7 @@ export const IeltsHubPage: React.FC = () => {
               <p className="text-[11px] text-indigo-100 mt-1">Tiến độ: {stats.thematicAvg}%</p>
             </div>
             <div className="p-4 rounded-2xl bg-white/15 backdrop-blur-sm min-w-[145px]">
-              <p className="text-[11px] text-indigo-100">Sách Cambridge (20U)</p>
+              <p className="text-[11px] text-indigo-100">Sách Cambridge (25U)</p>
               <p className="text-xl font-extrabold mt-0.5">
                 {stats.completedBook}/{CAMBRIDGE_BOOK_TOPICS.length}
               </p>
@@ -238,7 +239,7 @@ export const IeltsHubPage: React.FC = () => {
                 : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700'
             }`}
           >
-            <BookMarked className="w-3.5 h-3.5" /> Sách Cambridge Vocab for IELTS (Unit 1–20)
+            <BookMarked className="w-3.5 h-3.5" /> Sách Cambridge Vocab for IELTS (Unit 1–25)
           </button>
         </div>
 
@@ -304,15 +305,15 @@ export const IeltsHubPage: React.FC = () => {
               <div className="flex items-center gap-2">
                 <Badge variant="amber">Phân hệ 2 • Sách IELTS Chuẩn</Badge>
                 <h2 className="text-lg font-bold text-slate-900 dark:text-white">
-                  Cambridge Vocabulary for IELTS — Trọn bộ Unit 1 → Unit 20
+                  Cambridge Vocabulary for IELTS — Trọn bộ Unit 1 → Unit 25
                 </h2>
               </div>
               <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">
-                Bám sát trọn bộ 20 Units của tác giả Pauline Cullen (Cambridge University Press): từ vựng học thuật, bẫy ngữ pháp thường gặp, 6 chế độ luyện tập và IELTS Speaking Role-play.
+                Bám sát trọn bộ 25 Units của tác giả Pauline Cullen (Cambridge University Press) với đầy đủ Wordlist (~50 từ/Unit cho Units 1–20 + 5 Units Language Building & Writing Task 1–2), bẫy ngữ pháp, 6 chế độ luyện tập và IELTS Speaking Role-play.
               </p>
             </div>
             <span className="text-xs font-semibold text-slate-500 shrink-0">
-              {stats.completedBook}/20 Units hoàn thành
+              {stats.completedBook}/{CAMBRIDGE_BOOK_TOPICS.length} Units hoàn thành
             </span>
           </div>
 
@@ -320,11 +321,12 @@ export const IeltsHubPage: React.FC = () => {
           <div className="flex flex-wrap items-center gap-2">
             {(
               [
-                { id: 'all', label: 'Tất cả 20 Units' },
+                { id: 'all', label: `Tất cả ${CAMBRIDGE_BOOK_TOPICS.length} Units` },
                 { id: '1-5', label: 'Units 1–5: Family, Health & Study' },
                 { id: '6-10', label: 'Units 6–10: Language, History, Nature & Space' },
                 { id: '11-15', label: 'Units 11–15: Design, IT, Global & Green' },
                 { id: '16-20', label: 'Units 16–20: Energy, Business, Law, Media & Arts' },
+                { id: '21-25', label: 'Units 21–25: Language Building & Writing Task 1–2' },
               ] as const
             ).map((r) => (
               <button

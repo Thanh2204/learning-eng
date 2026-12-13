@@ -51,16 +51,16 @@ export const LEVELS: Level[] = [
     badgeColor: 'rose',
     orderIndex: 4,
   },
-  // Module 2: IELTS Hub — Sub-module B: Cambridge Vocabulary for IELTS Book (Unit 1 -> 20)
+  // Module 2: IELTS Hub — Sub-module B: Cambridge Vocabulary for IELTS Book (Unit 1 -> 25)
   {
     id: 'level-5',
     slug: 'cambridge-vocabulary-for-ielts',
     code: 'CAMBRIDGE IELTS',
     track: 'ielts_book',
-    title: 'Cambridge Vocabulary for IELTS (Unit 1 → 20)',
-    viTitle: 'Trọn bộ sách Pauline Cullen — 20 Units chuẩn Cambridge',
+    title: 'Cambridge Vocabulary for IELTS (Unit 1 → 25)',
+    viTitle: 'Trọn bộ sách Pauline Cullen — 25 Units đầy đủ Wordlist',
     description:
-      'Học bài bản theo đúng 20 Unit của bộ sách kinh điển Cambridge Vocabulary for IELTS (Pauline Cullen): từ vựng học thuật, Word Families, Collocations, luyện tập 6 chế độ và thực hành IELTS Speaking.',
+      'Học bài bản theo trọn bộ 25 Unit của bộ sách kinh điển Cambridge Vocabulary for IELTS (Pauline Cullen) với hơn 1.180 từ vựng học thuật, Word Families, Collocations, kỹ năng Writing Task 1–2, 6 chế độ luyện tập và IELTS Speaking.',
     badgeColor: 'amber',
     orderIndex: 5,
   },

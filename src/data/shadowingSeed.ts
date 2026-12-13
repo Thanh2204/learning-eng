@@ -1,11 +1,11 @@
 import { ShadowingVideo } from '../types';
 
-export const SHADOWING_SEED_VERSION = 1;
+export const SHADOWING_SEED_VERSION = 2;
 
 /**
- * Curated, oEmbed-verified short YouTube shadowing videos across all 48 topics
+ * Curated, oEmbed-verified short YouTube shadowing videos across all 53 topics
  * (BBC Learning English, TED-Ed, British Council, English at Work, QA/Agile & English Shadowing channels).
- * Total: 189 verified videos (3–4 per topic).
+ * Total: 209 verified videos (3–4 per topic).
  */
 export const CURATED_SHADOWING_VIDEOS: ShadowingVideo[] = [
   {
@@ -2082,6 +2082,226 @@ export const CURATED_SHADOWING_VIDEOS: ShadowingVideo[] = [
     "title": "Why read books, not screens? ⏲️ 6 Minute English",
     "description": "Kênh: BBC Learning English • Thời lượng: 6:22. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing hàng ngày.",
     "url": "https://www.youtube.com/watch?v=h_pvijqmolQ",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_190",
+    "topicId": "t-cam-u21",
+    "title": "5 linkers for natural conversation 🗣️ #shorts",
+    "description": "Kênh: BBC Learning English • Thời lượng: 1:00. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=B-URHF4gGbs",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_191",
+    "topicId": "t-cam-u21",
+    "title": "Morning routine: Phrasal verbs with Georgie",
+    "description": "Kênh: BBC Learning English • Thời lượng: 2:34. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=t25LxJkZ1Ng",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_192",
+    "topicId": "t-cam-u21",
+    "title": "Friendships: Phrasal verbs with Georgie",
+    "description": "Kênh: BBC Learning English • Thời lượng: 2:25. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=0TNG3uPcey0",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_193",
+    "topicId": "t-cam-u21",
+    "title": "BBC English Masterclass: Learn these useful phrases for English conversation 🗣️",
+    "description": "Kênh: BBC Learning English • Thời lượng: 3:39. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=HaJ01IG-50U",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_194",
+    "topicId": "t-cam-u22",
+    "title": "What are collocations? | English Language Learning Tips | Cambridge English",
+    "description": "Kênh: English with Cambridge • Thời lượng: 2:30. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=nh8r9SDmHn4",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_195",
+    "topicId": "t-cam-u22",
+    "title": "Prefixes and Suffixes | English Language Learning Tips | Cambridge English",
+    "description": "Kênh: English with Cambridge • Thời lượng: 3:06. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=RPqxNqO8u-A",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_196",
+    "topicId": "t-cam-u22",
+    "title": "The prefixes 'out-' and 'over-'  - Learners' Questions",
+    "description": "Kênh: BBC Learning English • Thời lượng: 4:28. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=XdDXUYlTj5Q",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_197",
+    "topicId": "t-cam-u22",
+    "title": "PREFIXES & SUFFIXES | English Lesson",
+    "description": "Kênh: Kevin Spaans • Thời lượng: 5:59. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=uc8AgRPyFe8",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_198",
+    "topicId": "t-cam-u23",
+    "title": "IELTS Writing Task 1: useful vocabulary for describing graphs with a trend",
+    "description": "Kênh: IELTS Mastery with Nash Akthar • Thời lượng: 3:39. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=PHVZmIytJMI",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_199",
+    "topicId": "t-cam-u23",
+    "title": "IELTS Writing Task 1: How to Describe Graphs and Charts",
+    "description": "Kênh: ScoreReady English • Thời lượng: 2:58. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=h3R4mleoxZo",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_200",
+    "topicId": "t-cam-u23",
+    "title": "IELTS Task 1 Bar Graphs Vocabulary and Strategy",
+    "description": "Kênh: AcademicEnglishHelp • Thời lượng: 10:04. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=uGOSXlQUTT4",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_201",
+    "topicId": "t-cam-u23",
+    "title": "Writing Task 1 IELTS Academic: The 4-Paragraph Structure for All 7 Charts",
+    "description": "Kênh: Turbo IELTS • Thời lượng: 7:43. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=y4YCo7XhqbI",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_202",
+    "topicId": "t-cam-u24",
+    "title": "24 Linking Words for the IELTS Writing Task 1 & 2 Test | Tips",
+    "description": "Kênh: IELTS Worldly • Thời lượng: 3:39. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=UdeXrgBmu2E",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_203",
+    "topicId": "t-cam-u24",
+    "title": "IELTS Writing Task 2: Linking Words for the Conclusion",
+    "description": "Kênh: IELTS Liz • Thời lượng: 4:13. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=EftvWVUE09M",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_204",
+    "topicId": "t-cam-u24",
+    "title": "IELTS Academic Writing Vocabulary Task 2 | 20 Words You NEED for Band 7+",
+    "description": "Kênh: IELTS with Juva • Thời lượng: 9:21. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=NKJMcOHZan0",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_205",
+    "topicId": "t-cam-u24",
+    "title": "Understand IELTS Writing Task 2 in 5 Minutes",
+    "description": "Kênh: IELTS Advantage • Thời lượng: 5:54. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=yvt8RzGNhBc",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_206",
+    "topicId": "t-cam-u25",
+    "title": "IELTS General Training Writing Task 1  #ieltsgt #generaltraining",
+    "description": "Kênh: IELTS MIND MAP • Thời lượng: 1:55. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=8EgZAYQeC20",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_207",
+    "topicId": "t-cam-u25",
+    "title": "IELTS GENERAL WRITING TASK 1 | SAMPLE LETTER | INFORMAL",
+    "description": "Kênh: TheEnglishMaster 247 • Thời lượng: 2:08. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=m212CR0SogQ",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_208",
+    "topicId": "t-cam-u25",
+    "title": "Letter Writing | Types, Format, and Examples",
+    "description": "Kênh: Tutors • Thời lượng: 3:04. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=Gfe0QiYXRto",
+    "difficulty": "Advanced",
+    "isWatched": false,
+    "isFavorite": false,
+    "createdAt": "2026-12-13T00:00:00.000Z"
+  },
+  {
+    "id": "seed_vid_209",
+    "topicId": "t-cam-u25",
+    "title": "IELTS Writing Task 1: How to organise your writing",
+    "description": "Kênh: IELTS Liz • Thời lượng: 3:04. Video ngắn, phát âm chuẩn rõ ràng — phù hợp luyện nghe & Shadowing IELTS.",
+    "url": "https://www.youtube.com/watch?v=TzLyARGcTEA",
     "difficulty": "Advanced",
     "isWatched": false,
     "isFavorite": false,

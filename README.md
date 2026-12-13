@@ -9,14 +9,14 @@
 
 ## Tính năng nổi bật
 
-### 1. Lộ trình học tách biệt 2 Module rõ ràng (**48 Topics • 639 từ vựng chọn lọc**)
+### 1. Lộ trình học tách biệt 2 Module rõ ràng (**53 Topics • 1.619 từ vựng chọn lọc**)
 - **General & IT Roadmap (`/roadmap` — 22 Topics):**
   - **Level 1 — Foundation & Daily Communication (A2):** 8 Topics giao tiếp đời sống (Self-introduction, Daily Routines, Family, Food & Drinks, Shopping, Travel, Hobbies, Health & Lifestyle).
   - **Level 2 — Practical English (B1):** 8 Topics giao tiếp tự nhiên & công sở (Expressing Opinions, Agreeing & Disagreeing, Problem Solving, Meetings & Discussions, Time Management, Job Interviews, Workplace Communication, Email & Messaging).
   - **Level 3 — Professional IT & QA/QC (B1–B2):** 6 Topics chuyên ngành công nghệ (Software Development, Software Testing Fundamentals, Manual Testing, Automation Testing, Bug Reporting, API Testing / Agile & Scrum).
-- **IELTS Hub (`/ielts` — 26 Topics):**
+- **IELTS Hub (`/ielts` — 31 Topics):**
   - **IELTS Thematic Topics (B2–C1):** 6 chủ đề trọng điểm (Education, Environment, Technology & Society, Urbanization, Health & Wellbeing, Globalization).
-  - **Trọn bộ *Cambridge Vocabulary for IELTS* (Unit 1 → Unit 20):** Tích hợp đầy đủ 20 bài học kèm collocations, ví dụ học thuật và thẻ nguồn sách.
+  - **Trọn bộ *Cambridge Vocabulary for IELTS* (Unit 1 → Unit 25 — 1.180 từ vựng):** Bao phủ đầy đủ Wordlist cho 20 Units chủ điểm (~50 từ/Unit) + 5 Units kỹ năng (*Language Building 1–2, Academic Writing Task 1, Academic Writing Task 2, General Training Writing*).
 
 ### 2. Cấu trúc học tập đầy đủ trong mỗi Topic
 - **Overview:** Mục tiêu hoàn thành theo 4 tiêu chí thực chất (từ vựng ≥ 70%, ngữ pháp, ≥ 3 chế độ Practice đạt ≥ 70%, hội thoại thực tế).
@@ -26,8 +26,8 @@
 - **6 chế độ Practice tương tác:** Flashcards, Fill in the Blanks, Listening (Dictation & Comprehension có transcript + tốc độ đọc), Sentence Ordering, Multiple Choice, Translation.
 - **Real-life Conversation & AI Role-play:** 2–3 tình huống thực tế/Topic kèm chế độ nhập vai hội thoại AI (hỗ trợ chế độ local offline hoặc gắn Gemini/OpenAI API Key trong Cài đặt) và tổng kết góp ý cuối buổi.
 
-### 3. Shadowing Pro Studio (**189 Video YouTube xác thực**)
-- Tích hợp sẵn **3–4 video YouTube ngắn, dễ nghe cho toàn bộ 48 Topics** (BBC Learning English, TED-Ed, British Council, Fireship, Guru99, Postman, English Shadowing...).
+### 3. Shadowing Pro Studio (**209 Video YouTube xác thực**)
+- Tích hợp sẵn **3–4 video YouTube ngắn, dễ nghe cho toàn bộ 53 Topics** (BBC Learning English, TED-Ed, British Council, Fireship, Guru99, Postman, IELTS Liz, English with Cambridge, English Shadowing...).
 - Trình phát **Shadowing Pro Studio** (YouTube IFrame API):
   - Tua nhanh `-5s / -3s / +3s`, chỉnh tốc độ `0.5x → 1.25x`.
   - **A–B Loop:** Lặp lại liên tục đúng đoạn câu khó nghe.
@@ -103,7 +103,7 @@ npm run preview
 │   │   ├── topic/          # Overview, Vocabulary, Grammar, Examples
 │   │   └── ui/             # CommonUI & VoicePronunciationCheck
 │   ├── context/            # AppContext & ThemeContext
-│   ├── data/               # 48 Topics, Cambridge 20 Units, 189 Shadowing videos, Studio Lab
+│   ├── data/               # 53 Topics, Cambridge 25 Units (1.180 từ), 209 Shadowing videos, Studio Lab
 │   ├── pages/              # Dashboard, Roadmap, IELTS Hub, Topic Detail, Studio, Review, Notebook, Progress, Settings
 │   ├── services/           # SRS Engine (SM-2), Speech Service, Roleplay, Evaluation, Storage
 │   └── types/              # TypeScript interfaces

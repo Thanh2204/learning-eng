@@ -415,7 +415,7 @@ export const DashboardPage: React.FC = () => {
       <div>
         <div className="flex items-center justify-between mb-3">
           <h2 className="text-base font-bold text-slate-900 dark:text-white">
-            Module 2: IELTS Mastery Hub (26 Bài học — Chủ đề & Sách Cambridge)
+            Module 2: IELTS Mastery Hub ({IELTS_THEMATIC_TOPICS.length + CAMBRIDGE_BOOK_TOPICS.length} Bài học — Chủ đề & Sách Cambridge)
           </h2>
           <button
             onClick={() => navigate('/ielts')}
@@ -458,20 +458,20 @@ export const DashboardPage: React.FC = () => {
             </div>
           </Card>
 
-          {/* Sub-module B: Cambridge Vocabulary for IELTS (Unit 1 -> 20) */}
+          {/* Sub-module B: Cambridge Vocabulary for IELTS (Unit 1 -> 25) */}
           <Card className="p-5 flex flex-col justify-between">
             <div>
               <div className="flex items-center justify-between gap-2 mb-2">
-                <Badge variant="amber">Sách Cambridge • Trọn bộ 20 Units</Badge>
+                <Badge variant="amber">Sách Cambridge • Trọn bộ {CAMBRIDGE_BOOK_TOPICS.length} Units</Badge>
                 <span className="text-xs font-semibold text-slate-500 whitespace-nowrap shrink-0">
-                  Unit 1 → 20
+                  Unit 1 → 25
                 </span>
               </div>
               <h3 className="font-bold text-slate-900 dark:text-white">
                 Cambridge Vocabulary for IELTS (Pauline Cullen)
               </h3>
               <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
-                Học bài bản từ Unit 1 (Growing up) đến Unit 20 (The arts) kèm 6 chế độ luyện tập & IELTS Speaking.
+                Học bài bản trọn bộ Unit 1 (Growing up) đến Unit 25 (General Training Writing) với hơn 1.180 từ vựng, 6 chế độ luyện tập & IELTS Speaking.
               </p>
               <div className="space-y-2 mt-3 max-h-52 overflow-y-auto pr-1">
                 {CAMBRIDGE_BOOK_TOPICS.map((t) => (

@@ -86,7 +86,7 @@ export const TopicDetailPage: React.FC = () => {
       : '/roadmap';
   const backLabel =
     level?.track === 'ielts_book'
-      ? 'Cambridge Vocabulary for IELTS (Unit 1–20)'
+      ? 'Cambridge Vocabulary for IELTS (Unit 1–25)'
       : level?.track === 'ielts_topics'
       ? 'IELTS Hub'
       : 'General & IT Roadmap';

@@ -24,6 +24,7 @@ export const VocabularyHubPage: React.FC = () => {
   const { data, toggleVocabMastered, toggleVocabNeedReview, saveVocabToNotebook } = useApp();
   const [query, setQuery] = useState('');
   const [topicFilter, setTopicFilter] = useState('all');
+  const [visibleCount, setVisibleCount] = useState(36);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -37,6 +38,9 @@ export const VocabularyHubPage: React.FC = () => {
       );
     });
   }, [query, topicFilter]);
+
+  const displayed = filtered.slice(0, visibleCount);
+  const remaining = filtered.length - displayed.length;
 
   return (
     <div className="space-y-5">
@@ -52,14 +56,20 @@ export const VocabularyHubPage: React.FC = () => {
           <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
           <input
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
+            onChange={(e) => {
+              setQuery(e.target.value);
+              setVisibleCount(36);
+            }}
             placeholder="Tìm từ vựng tiếng Anh hoặc nghĩa tiếng Việt..."
             className="w-full pl-10 pr-4 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
           />
         </div>
         <select
           value={topicFilter}
-          onChange={(e) => setTopicFilter(e.target.value)}
+          onChange={(e) => {
+            setTopicFilter(e.target.value);
+            setVisibleCount(36);
+          }}
           className="px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm"
         >
           <option value="all">Tất cả Topics ({ALL_TOPICS.length})</option>
@@ -72,7 +82,7 @@ export const VocabularyHubPage: React.FC = () => {
       </Card>
 
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-        {filtered.map((v) => {
+        {displayed.map((v) => {
           const topic = ALL_TOPICS.find((t) => t.id === v.topicId);
           const isMastered = Boolean(data.topicProgress[v.topicId]?.vocabMasteredIds.includes(v.id));
           const needReview = Boolean(data.vocabSrs[v.id]?.needReview);
@@ -135,6 +145,18 @@ export const VocabularyHubPage: React.FC = () => {
           );
         })}
       </div>
+
+      {remaining > 0 && (
+        <div className="flex justify-center pt-2">
+          <button
+            type="button"
+            onClick={() => setVisibleCount((c) => c + 36)}
+            className="px-5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-200 shadow-sm"
+          >
+            Xem thêm từ vựng ({remaining} từ còn lại)
+          </button>
+        </div>
+      )}
     </div>
   );
 };

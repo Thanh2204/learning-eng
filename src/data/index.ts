@@ -12,10 +12,15 @@ import { CAMBRIDGE_UNITS_1_TO_5 } from './topics/cambridgeIeltsPart1';
 import { CAMBRIDGE_UNITS_6_TO_10 } from './topics/cambridgeIeltsPart2';
 import { CAMBRIDGE_UNITS_11_TO_15 } from './topics/cambridgeIeltsPart3';
 import { CAMBRIDGE_UNITS_16_TO_20 } from './topics/cambridgeIeltsPart4';
+import { CAMBRIDGE_UNITS_21_TO_25 } from './topics/cambridgeIeltsPart5';
 import { LEVEL_1_VOCAB_EXTRA } from './vocabPacks/level1VocabPack';
 import { LEVEL_2_VOCAB_EXTRA } from './vocabPacks/level2VocabPack';
 import { LEVEL_3_VOCAB_EXTRA } from './vocabPacks/level3VocabPack';
 import { LEVEL_4_IELTS_VOCAB_EXTRA } from './vocabPacks/level4IeltsVocabPack';
+import { CAMBRIDGE_FULL_U1_5 } from './vocabPacks/cambridgeFullU1_5';
+import { CAMBRIDGE_FULL_U6_10 } from './vocabPacks/cambridgeFullU6_10';
+import { CAMBRIDGE_FULL_U11_15 } from './vocabPacks/cambridgeFullU11_15';
+import { CAMBRIDGE_FULL_U16_20 } from './vocabPacks/cambridgeFullU16_20';
 
 export { LEVELS };
 
@@ -25,6 +30,10 @@ for (const item of [
   ...LEVEL_2_VOCAB_EXTRA,
   ...LEVEL_3_VOCAB_EXTRA,
   ...LEVEL_4_IELTS_VOCAB_EXTRA,
+  ...CAMBRIDGE_FULL_U1_5,
+  ...CAMBRIDGE_FULL_U6_10,
+  ...CAMBRIDGE_FULL_U11_15,
+  ...CAMBRIDGE_FULL_U16_20,
 ]) {
   if (!EXTRA_VOCAB_BY_TOPIC[item.topicId]) {
     EXTRA_VOCAB_BY_TOPIC[item.topicId] = [];
@@ -45,6 +54,7 @@ const RAW_TOPICS: Topic[] = [
   ...CAMBRIDGE_UNITS_6_TO_10,
   ...CAMBRIDGE_UNITS_11_TO_15,
   ...CAMBRIDGE_UNITS_16_TO_20,
+  ...CAMBRIDGE_UNITS_21_TO_25,
 ];
 
 export const ALL_TOPICS: Topic[] = RAW_TOPICS.map((topic) => {
